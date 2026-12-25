@@ -23,9 +23,11 @@
   <img src="demo.gif" width="800" alt="One command installs Calm DNS, the setup runs on an interactive screen, then the dashboard opens"><br>
   <sub>Sped up and made with example data</sub>
 </p>
+
 > [!TIP]
 > **Official download:** Calm DNS is published only here on GitHub, at [github.com/calmdns/calmdns](https://github.com/calmdns/calmdns).
 > Please don't download it from other sites, so you can be sure you have the original, up-to-date version. You'll find its SHA-256 on the [Releases page](https://github.com/calmdns/calmdns/releases).
+
 > [!NOTE]
 > Calm DNS is an early release. Try it on a spare computer before you put your whole home on it.
 
